@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kebijakan Privasi — SDM Rendah</title>
+  <title>Privacy Policy / Kebijakan Privasi — SDM Rendah</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -32,7 +32,36 @@
       vertical-align: middle;
     }
     header p { margin-top: 10px; font-size: 12px; color: #555566; letter-spacing: 1px; }
+
+    /* Language toggle */
+    .lang-toggle {
+      display: flex;
+      gap: 8px;
+      margin-top: 16px;
+    }
+    .lang-btn {
+      padding: 5px 14px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      border: 1px solid #252535;
+      background: transparent;
+      color: #555566;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .lang-btn.active {
+      border-color: #00d4ff;
+      color: #00d4ff;
+      background: rgba(0,212,255,0.06);
+    }
+
     main { max-width: 760px; margin: 0 auto; padding: 40px 24px 80px; }
+
+    .lang-section { display: none; }
+    .lang-section.active { display: block; }
+
     h2 {
       font-size: 11px; font-weight: 800; letter-spacing: 2px;
       text-transform: uppercase; color: #444455;
@@ -67,123 +96,247 @@
 
 <header>
   <div><span class="accent"></span><h1>SDM Rendah</h1></div>
-  <p>KEBIJAKAN PRIVASI &nbsp;&middot;&nbsp; NILEM STUDIO</p>
+  <p>PRIVACY POLICY / KEBIJAKAN PRIVASI &nbsp;&middot;&nbsp; NILEM STUDIO</p>
+  <div class="lang-toggle">
+    <button class="lang-btn active" onclick="setLang('id')">🇮🇩 Indonesia</button>
+    <button class="lang-btn" onclick="setLang('en')">🇬🇧 English</button>
+  </div>
 </header>
 
 <main>
 
-  <p style="margin-top: 8px; font-size: 13px; color: #555566;">
-    Terakhir diperbarui: 25 Mei 2026
-  </p>
+  <!-- ══════════════════════════════════════════ BAHASA INDONESIA ══ -->
+  <div class="lang-section active" id="lang-id">
 
-  <h2>Pendahuluan</h2>
-  <p>
-    Aplikasi <span class="highlight">SDM Rendah</span> dikembangkan oleh
-    <span class="highlight">Nilem Studio</span> sebagai aplikasi kuis gamifikasi
-    untuk melatih kemampuan berpikir kritis, logika, dan penalaran.
-    Kebijakan privasi ini menjelaskan bagaimana kami mengumpulkan, menggunakan,
-    dan melindungi data Anda.
-  </p>
-  <p>
-    Dengan menggunakan aplikasi ini, Anda menyetujui kebijakan ini.
-    Jika tidak setuju, silakan berhenti menggunakan aplikasi.
-  </p>
-
-  <h2>Data yang Dikumpulkan</h2>
-
-  <p><strong style="color:#fff;">Jika Anda login dengan Google:</strong></p>
-  <ul>
-    <li>Nama tampilan (display name)</li>
-    <li>Alamat email</li>
-    <li>Foto profil</li>
-  </ul>
-
-  <p><strong style="color:#fff;">Jika Anda bermain tanpa akun (Tamu):</strong></p>
-  <ul>
-    <li>Tidak ada data pribadi yang dikumpulkan</li>
-    <li>Progress kuis disimpan lokal di perangkat Anda saja</li>
-  </ul>
-
-  <p><strong style="color:#fff;">Data yang selalu dikumpulkan:</strong></p>
-  <ul>
-    <li>Progress kuis dan skor (disimpan lokal via SharedPreferences)</li>
-    <li>Preferensi pengaturan suara (lokal)</li>
-    <li>Data analitik agregat via Firebase Analytics (tidak dapat diidentifikasi secara personal)</li>
-  </ul>
-
-  <h2>Penggunaan Data</h2>
-  <p>Data yang dikumpulkan digunakan untuk:</p>
-  <ul>
-    <li>Menyimpan dan menampilkan progress kuis Anda</li>
-    <li>Mengelola akun dan autentikasi (jika login dengan Google)</li>
-    <li>Meningkatkan kualitas aplikasi berdasarkan data penggunaan anonim</li>
-    <li>Menampilkan iklan yang relevan (via Google AdMob)</li>
-  </ul>
-
-  <h2>Iklan</h2>
-  <p>
-    Aplikasi ini menggunakan <span class="highlight">Google AdMob</span> untuk
-    menampilkan iklan. AdMob dapat mengumpulkan dan menggunakan data perangkat
-    untuk menampilkan iklan yang relevan, sesuai dengan
-    <a href="https://policies.google.com/privacy" target="_blank">Kebijakan Privasi Google</a>.
-  </p>
-
-  <h2>Layanan Pihak Ketiga</h2>
-  <p>Aplikasi ini menggunakan layanan berikut, masing-masing dengan kebijakan privasi sendiri:</p>
-  <ul>
-    <li><a href="https://firebase.google.com/support/privacy" target="_blank">Firebase (Google)</a> — autentikasi, database, dan analitik</li>
-    <li><a href="https://policies.google.com/privacy" target="_blank">Google AdMob</a> — iklan</li>
-    <li><a href="https://policies.google.com/privacy" target="_blank">Google Sign-In</a> — autentikasi opsional</li>
-  </ul>
-  <p>
-    Kami <strong style="color:#fff;">tidak menjual atau membagikan</strong> data
-    pribadi Anda ke pihak ketiga lain di luar layanan yang disebutkan di atas.
-  </p>
-
-  <h2>Keamanan Data</h2>
-  <div class="card">
-    <p>
-      Semua komunikasi antara aplikasi dan server menggunakan
-      <span class="highlight">HTTPS terenkripsi</span>.
-      Data yang disimpan di Firebase dilindungi oleh infrastruktur keamanan Google Cloud.
+    <p style="margin-top: 8px; font-size: 13px; color: #555566;">
+      Terakhir diperbarui: 25 Mei 2026
     </p>
-  </div>
 
-  <h2>Hak Pengguna</h2>
-  <p>Anda berhak untuk:</p>
-  <ul>
-    <li>Meminta akses ke data pribadi Anda yang kami simpan</li>
-    <li>Meminta penghapusan data akun Anda</li>
-    <li>Menggunakan aplikasi tanpa login (mode Tamu — tanpa data pribadi tersimpan di server)</li>
-  </ul>
-  <p>Untuk mengajukan permintaan, hubungi kami di email di bawah.</p>
-
-  <h2>Anak-Anak</h2>
-  <p>
-    Aplikasi ini tidak ditujukan untuk anak-anak di bawah usia 13 tahun.
-    Kami tidak secara sengaja mengumpulkan data dari anak di bawah 13 tahun.
-  </p>
-
-  <h2>Perubahan Kebijakan</h2>
-  <p>
-    Kebijakan ini dapat diperbarui sewaktu-waktu. Perubahan signifikan akan
-    diinformasikan melalui pembaruan aplikasi. Tanggal "Terakhir diperbarui"
-    di atas akan selalu mencerminkan versi terkini.
-  </p>
-
-  <h2>Kontak</h2>
-  <div class="card">
+    <h2>Pendahuluan</h2>
     <p>
-      Nilem Studio<br>
-      Email: <a href="mailto:bapakbapakngulik@gmail.com">bapakbapakngulik@gmail.com</a>
+      Aplikasi <span class="highlight">SDM Rendah</span> dikembangkan oleh
+      <span class="highlight">Nilem Studio</span> sebagai aplikasi kuis gamifikasi
+      untuk melatih kemampuan berpikir kritis, logika, dan penalaran.
+      Kebijakan privasi ini menjelaskan bagaimana kami mengumpulkan, menggunakan,
+      dan melindungi data Anda.
     </p>
-  </div>
+    <p>
+      Dengan menggunakan aplikasi ini, Anda menyetujui kebijakan ini.
+      Jika tidak setuju, silakan berhenti menggunakan aplikasi.
+    </p>
+
+    <h2>Data yang Dikumpulkan</h2>
+    <p><strong style="color:#fff;">Jika Anda login dengan Google:</strong></p>
+    <ul>
+      <li>Nama tampilan (display name)</li>
+      <li>Alamat email</li>
+      <li>Foto profil</li>
+    </ul>
+    <p><strong style="color:#fff;">Jika Anda bermain tanpa akun (Tamu):</strong></p>
+    <ul>
+      <li>Tidak ada data pribadi yang dikumpulkan</li>
+      <li>Progress kuis disimpan lokal di perangkat Anda saja</li>
+    </ul>
+    <p><strong style="color:#fff;">Data yang selalu dikumpulkan:</strong></p>
+    <ul>
+      <li>Progress kuis dan skor (disimpan lokal via SharedPreferences)</li>
+      <li>Preferensi pengaturan suara (lokal)</li>
+      <li>Data analitik agregat via Firebase Analytics (tidak dapat diidentifikasi secara personal)</li>
+    </ul>
+
+    <h2>Penggunaan Data</h2>
+    <p>Data yang dikumpulkan digunakan untuk:</p>
+    <ul>
+      <li>Menyimpan dan menampilkan progress kuis Anda</li>
+      <li>Mengelola akun dan autentikasi (jika login dengan Google)</li>
+      <li>Meningkatkan kualitas aplikasi berdasarkan data penggunaan anonim</li>
+      <li>Menampilkan iklan yang relevan (via Google AdMob)</li>
+    </ul>
+
+    <h2>Iklan</h2>
+    <p>
+      Aplikasi ini menggunakan <span class="highlight">Google AdMob</span> untuk
+      menampilkan iklan. AdMob dapat mengumpulkan dan menggunakan data perangkat
+      untuk menampilkan iklan yang relevan, sesuai dengan
+      <a href="https://policies.google.com/privacy" target="_blank">Kebijakan Privasi Google</a>.
+    </p>
+
+    <h2>Layanan Pihak Ketiga</h2>
+    <p>Aplikasi ini menggunakan layanan berikut, masing-masing dengan kebijakan privasi sendiri:</p>
+    <ul>
+      <li><a href="https://firebase.google.com/support/privacy" target="_blank">Firebase (Google)</a> — autentikasi, database, dan analitik</li>
+      <li><a href="https://policies.google.com/privacy" target="_blank">Google AdMob</a> — iklan</li>
+      <li><a href="https://policies.google.com/privacy" target="_blank">Google Sign-In</a> — autentikasi opsional</li>
+    </ul>
+    <p>
+      Kami <strong style="color:#fff;">tidak menjual atau membagikan</strong> data
+      pribadi Anda ke pihak ketiga lain di luar layanan yang disebutkan di atas.
+    </p>
+
+    <h2>Keamanan Data</h2>
+    <div class="card">
+      <p>
+        Semua komunikasi antara aplikasi dan server menggunakan
+        <span class="highlight">HTTPS terenkripsi</span>.
+        Data yang disimpan di Firebase dilindungi oleh infrastruktur keamanan Google Cloud.
+      </p>
+    </div>
+
+    <h2>Hak Pengguna</h2>
+    <p>Anda berhak untuk:</p>
+    <ul>
+      <li>Meminta akses ke data pribadi Anda yang kami simpan</li>
+      <li>Meminta penghapusan data akun Anda</li>
+      <li>Menggunakan aplikasi tanpa login (mode Tamu — tanpa data pribadi tersimpan di server)</li>
+    </ul>
+    <p>Untuk mengajukan permintaan, hubungi kami di email di bawah.</p>
+
+    <h2>Anak-Anak</h2>
+    <p>
+      Aplikasi ini tidak ditujukan untuk anak-anak di bawah usia 13 tahun.
+      Kami tidak secara sengaja mengumpulkan data dari anak di bawah 13 tahun.
+    </p>
+
+    <h2>Perubahan Kebijakan</h2>
+    <p>
+      Kebijakan ini dapat diperbarui sewaktu-waktu. Perubahan signifikan akan
+      diinformasikan melalui pembaruan aplikasi. Tanggal "Terakhir diperbarui"
+      di atas akan selalu mencerminkan versi terkini.
+    </p>
+
+    <h2>Kontak</h2>
+    <div class="card">
+      <p>
+        Nilem Studio<br>
+        Email: <a href="mailto:support@nilemstudio.com">support@nilemstudio.com</a>
+      </p>
+    </div>
+
+  </div><!-- /lang-id -->
+
+
+  <!-- ══════════════════════════════════════════════════ ENGLISH ══ -->
+  <div class="lang-section" id="lang-en">
+
+    <p style="margin-top: 8px; font-size: 13px; color: #555566;">
+      Last updated: May 25, 2026
+    </p>
+
+    <h2>Introduction</h2>
+    <p>
+      <span class="highlight">SDM Rendah</span> is developed by
+      <span class="highlight">Nilem Studio</span> as a gamified quiz app
+      designed to train critical thinking, logic, and reasoning skills.
+      This privacy policy explains how we collect, use, and protect your data.
+    </p>
+    <p>
+      By using this app, you agree to this policy.
+      If you disagree, please stop using the app.
+    </p>
+
+    <h2>Data We Collect</h2>
+    <p><strong style="color:#fff;">If you sign in with Google:</strong></p>
+    <ul>
+      <li>Display name</li>
+      <li>Email address</li>
+      <li>Profile photo</li>
+    </ul>
+    <p><strong style="color:#fff;">If you play as a Guest (no account):</strong></p>
+    <ul>
+      <li>No personal data is collected</li>
+      <li>Quiz progress is stored locally on your device only</li>
+    </ul>
+    <p><strong style="color:#fff;">Data always collected:</strong></p>
+    <ul>
+      <li>Quiz progress and scores (stored locally via SharedPreferences)</li>
+      <li>Audio preferences (local)</li>
+      <li>Aggregate analytics data via Firebase Analytics (not personally identifiable)</li>
+    </ul>
+
+    <h2>How We Use Your Data</h2>
+    <p>Collected data is used to:</p>
+    <ul>
+      <li>Save and display your quiz progress</li>
+      <li>Manage your account and authentication (if signed in with Google)</li>
+      <li>Improve app quality based on anonymous usage data</li>
+      <li>Display relevant advertisements (via Google AdMob)</li>
+    </ul>
+
+    <h2>Advertising</h2>
+    <p>
+      This app uses <span class="highlight">Google AdMob</span> to display ads.
+      AdMob may collect and use device data to show relevant advertisements,
+      in accordance with
+      <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>.
+    </p>
+
+    <h2>Third-Party Services</h2>
+    <p>This app uses the following services, each with their own privacy policies:</p>
+    <ul>
+      <li><a href="https://firebase.google.com/support/privacy" target="_blank">Firebase (Google)</a> — authentication, database, and analytics</li>
+      <li><a href="https://policies.google.com/privacy" target="_blank">Google AdMob</a> — advertising</li>
+      <li><a href="https://policies.google.com/privacy" target="_blank">Google Sign-In</a> — optional authentication</li>
+    </ul>
+    <p>
+      We <strong style="color:#fff;">do not sell or share</strong> your personal
+      data with any third parties beyond the services listed above.
+    </p>
+
+    <h2>Data Security</h2>
+    <div class="card">
+      <p>
+        All communication between the app and our servers uses
+        <span class="highlight">encrypted HTTPS</span>.
+        Data stored in Firebase is protected by Google Cloud's security infrastructure.
+      </p>
+    </div>
+
+    <h2>Your Rights</h2>
+    <p>You have the right to:</p>
+    <ul>
+      <li>Request access to the personal data we hold about you</li>
+      <li>Request deletion of your account data</li>
+      <li>Use the app without signing in (Guest mode — no personal data stored on our servers)</li>
+    </ul>
+    <p>To submit a request, contact us at the email below.</p>
+
+    <h2>Children</h2>
+    <p>
+      This app is not intended for children under the age of 13.
+      We do not knowingly collect data from children under 13.
+    </p>
+
+    <h2>Changes to This Policy</h2>
+    <p>
+      This policy may be updated at any time. Significant changes will be
+      communicated through app updates. The "Last updated" date above will
+      always reflect the most current version.
+    </p>
+
+    <h2>Contact</h2>
+    <div class="card">
+      <p>
+        Nilem Studio<br>
+        Email: <a href="mailto:support@nilemstudio.com">support@nilemstudio.com</a>
+      </p>
+    </div>
+
+  </div><!-- /lang-en -->
 
 </main>
 
 <footer>
   &copy; 2026 NILEM STUDIO &nbsp;&middot;&nbsp; SDM RENDAH &nbsp;&middot;&nbsp; ALL RIGHTS RESERVED
 </footer>
+
+<script>
+  function setLang(lang) {
+    document.querySelectorAll('.lang-section').forEach(el => el.classList.remove('active'));
+    document.querySelectorAll('.lang-btn').forEach(el => el.classList.remove('active'));
+    document.getElementById('lang-' + lang).classList.add('active');
+    event.target.classList.add('active');
+  }
+</script>
 
 </body>
 </html>
